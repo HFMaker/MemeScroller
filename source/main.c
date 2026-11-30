@@ -328,7 +328,7 @@ int main(void) {
 
                             if (hidKeysHeld() & KEY_B){
 
-                                kbd_text[0] = '\0'
+                                kbd_text[0] = '\0';
                                 consoleClear();
                                 clearScreen();
                                 clearTopScreen();

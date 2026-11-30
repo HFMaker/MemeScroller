@@ -1,4 +1,4 @@
-main.o: /home/manu/3ds-dev/meme_scroller/source/main.c \
+main.o: /home/manu/3ds-dev/memeScroller/source/main.c \
  /opt/devkitpro/libctru/include/3ds.h \
  /opt/devkitpro/libctru/include/3ds/types.h \
  /opt/devkitpro/libctru/include/3ds/result.h \
@@ -68,7 +68,16 @@ main.o: /home/manu/3ds-dev/meme_scroller/source/main.c \
  /opt/devkitpro/libctru/include/3ds/services/qtmc.h \
  /opt/devkitpro/libctru/include/3ds/services/srvpm.h \
  /opt/devkitpro/libctru/include/3ds/services/loader.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcucam.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcu_common.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcugpu.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcuhid.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcurtc.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcusnd.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcunwm.h \
  /opt/devkitpro/libctru/include/3ds/services/mcuhwc.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcupls.h \
+ /opt/devkitpro/libctru/include/3ds/services/mcucdc.h \
  /opt/devkitpro/libctru/include/3ds/services/cdcchk.h \
  /opt/devkitpro/libctru/include/3ds/gpu/gx.h \
  /opt/devkitpro/libctru/include/3ds/gpu/gpu.h \
@@ -155,7 +164,16 @@ main.o: /home/manu/3ds-dev/meme_scroller/source/main.c \
 /opt/devkitpro/libctru/include/3ds/services/qtmc.h:
 /opt/devkitpro/libctru/include/3ds/services/srvpm.h:
 /opt/devkitpro/libctru/include/3ds/services/loader.h:
+/opt/devkitpro/libctru/include/3ds/services/mcucam.h:
+/opt/devkitpro/libctru/include/3ds/services/mcu_common.h:
+/opt/devkitpro/libctru/include/3ds/services/mcugpu.h:
+/opt/devkitpro/libctru/include/3ds/services/mcuhid.h:
+/opt/devkitpro/libctru/include/3ds/services/mcurtc.h:
+/opt/devkitpro/libctru/include/3ds/services/mcusnd.h:
+/opt/devkitpro/libctru/include/3ds/services/mcunwm.h:
 /opt/devkitpro/libctru/include/3ds/services/mcuhwc.h:
+/opt/devkitpro/libctru/include/3ds/services/mcupls.h:
+/opt/devkitpro/libctru/include/3ds/services/mcucdc.h:
 /opt/devkitpro/libctru/include/3ds/services/cdcchk.h:
 /opt/devkitpro/libctru/include/3ds/gpu/gx.h:
 /opt/devkitpro/libctru/include/3ds/gpu/gpu.h:
